@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="演讲比赛流程管理系统/演讲比赛流程管理系统.vcxproj" Id="1e026dec-43dd-40be-ad07-3a890b1cebcc" />
+</Solution>
